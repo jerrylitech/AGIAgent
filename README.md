@@ -34,4 +34,4 @@ MedAgent · VideoAgent · EmbodiedAgent
 This repository currently holds the design and its public project page. No benchmark numbers are
 claimed yet.
 
-Project page: <https://0x0addc001.github.io/AGIAgent/>
+Project page: <https://jerrylitech.github.io/AGIAgent/>
